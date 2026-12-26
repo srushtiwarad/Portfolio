@@ -72,7 +72,7 @@
   .skip-link:focus{top:12px;}
 
   @media print{
-    .loader,.progress-bar,.to-top,header,.marquee,.hero .orb,.filter-row,.skip-link,.cmdk-overlay,.term-input-row{display:none!important;}
+    .loader,.progress-bar,.to-top,header,.marquee,.hero .orb,.skip-link,.cmdk-overlay,.term-input-row{display:none!important;}
     body{background:#fff;color:#111;}
     section{border-top:1px solid #ddd;padding:24px 0;}
     section:nth-of-type(even){background:#fff;}
@@ -95,11 +95,6 @@
   .loader-mark span{color:var(--accent);}
   @keyframes loaderIn{to{opacity:1;transform:scale(1);}}
 
-  /* Project filter tabs */
-  .filter-row{margin-bottom:28px;display:flex;flex-wrap:wrap;gap:8px;}
-  .filter-btn{background:var(--surface-2);border:1px solid var(--border);color:var(--text-dim);padding:8px 17px;border-radius:20px;font-size:0.85rem;cursor:pointer;transition:background .15s,color .15s,border-color .15s;}
-  .filter-btn:hover{border-color:var(--accent2);}
-  .filter-btn.active{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);}
 
   /* Back to top */
   .to-top{position:fixed;right:22px;bottom:22px;width:48px;height:48px;border-radius:50%;background:var(--surface);border:1px solid var(--border);cursor:pointer;z-index:60;opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;display:flex;align-items:center;justify-content:center;}
@@ -179,7 +174,7 @@
   .term-bar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid var(--border);background:var(--surface-2);}
   .term-bar .dot{width:7px;height:7px;border-radius:50%;background:var(--border);}
   .term-bar .fname{margin-left:8px;font-size:0.76rem;color:var(--text-dim);}
-  .terminal-body{margin:0;padding:22px 24px;min-height:110px;max-height:260px;overflow-y:auto;font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace;font-size:0.88rem;line-height:1.75;color:var(--accent2);white-space:pre-wrap;word-break:break-word;}
+  .terminal-body{margin:0;padding:22px 24px;height:260px;overflow-y:auto;font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace;font-size:0.88rem;line-height:1.75;color:var(--accent2);white-space:pre-wrap;word-break:break-word;}
   .term-line{margin-bottom:2px;}
   .term-line .cmd{color:var(--text);}
   .term-line .cmd::before{content:"srushti@portfolio:~$ ";color:var(--accent);}
@@ -237,7 +232,6 @@
   /* Projects */
   .proj{border:1px solid var(--border);border-radius:var(--radius);margin-bottom:16px;background:var(--surface);overflow:hidden;transition:border-color .2s, box-shadow .25s, transform .25s, opacity .25s;}
   .proj:hover{border-color:var(--accent2);box-shadow:0 18px 40px -22px rgba(0,0,0,.55);transform:translateY(-3px);}
-  .proj.proj-hidden{opacity:0;transform:translateY(8px);pointer-events:none;}
   .proj-grid{display:grid;grid-template-columns:200px 1fr;gap:0;}
   .mockup{background:var(--bg);border-right:1px solid var(--border);}
   .mockup-bar{display:flex;gap:5px;padding:9px 10px;border-bottom:1px solid var(--border);}
@@ -252,9 +246,6 @@
   .mb-cells i{border-radius:5px;display:block;}
   .mb-cells i:nth-child(1){background:var(--accent);} .mb-cells i:nth-child(2){background:var(--accent2);}
   .mb-cells i:nth-child(3){background:var(--surface-2);border:1px solid var(--border);} .mb-cells i:nth-child(4){background:var(--accent);opacity:.55;}
-  .mb-blob{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;height:100%;}
-  .mb-blob i{width:64px;height:64px;border-radius:60% 40% 55% 45%/45% 55% 40% 60%;background:linear-gradient(135deg,var(--accent2),var(--accent));display:block;}
-  .mb-blob .ln{width:70%;height:6px;background:var(--surface-2);border-radius:3px;}
   .mb-form{display:flex;flex-direction:column;justify-content:center;gap:9px;height:100%;}
   .mb-form .ln{height:7px;background:var(--surface-2);border-radius:4px;}
   .mb-form .btnln{align-self:flex-end;width:44px;height:16px;background:var(--accent);border-radius:10px;}
@@ -389,10 +380,10 @@
   </div>
   <div class="stats-band">
     <div class="wrap stats-grid">
-      <div class="stat reveal"><span class="stat-num" data-count="4">0</span><span class="stat-label">Projects shipped</span></div>
-      <div class="stat reveal"><span class="stat-num" data-count="2">0</span><span class="stat-label">Internships completed</span></div>
-      <div class="stat reveal"><span class="stat-num" data-count="8.12" data-decimal="1">0</span><span class="stat-label">CGPA (BCA)</span></div>
-      <div class="stat reveal"><span class="stat-num" data-count="3">0</span><span class="stat-label">Languages spoken</span></div>
+      <div class="stat reveal"><span class="stat-num" data-count="3">3</span><span class="stat-label">Projects shipped</span></div>
+      <div class="stat reveal"><span class="stat-num" data-count="2">2</span><span class="stat-label">Internships completed</span></div>
+      <div class="stat reveal"><span class="stat-num" data-count="8.12" data-decimal="2">8.12</span><span class="stat-label">CGPA (BCA)</span></div>
+      <div class="stat reveal"><span class="stat-num" data-count="3">3</span><span class="stat-label">Languages spoken</span></div>
     </div>
   </div>
 
@@ -419,14 +410,14 @@
       <div class="bento-card b-main reveal">
         <p class="kicker">About</p>
         <h2>A little about me</h2>
-        <p style="margin-top:20px;">I'm an MCA student and full-stack developer who enjoys owning the whole build — from sketching a UI in Figma to shipping authenticated, deployed applications. My internship at VTU's VRIF had me building dashboards and REST APIs with React and Node, while an earlier stint at Shriram Solutions took me deep into machine learning and computer vision for plant disease detection. I like problems that sit at the intersection of clean interfaces and real data.</p>
+        <p style="margin-top:20px;">I'm an MCA student and full-stack developer who enjoys owning the whole build — from sketching a UI in Figma to shipping authenticated, deployed applications. My internship at VTU's VRIF had me building dashboards and REST APIs with React and Node, while an earlier stint at Shriram Solutions took me deep into machine learning and computer vision. I like problems that sit at the intersection of clean interfaces and real data.</p>
         <div class="chip-row">
           <span class="chip">React.js</span><span class="chip">Node.js</span><span class="chip">MongoDB</span><span class="chip">Python</span><span class="chip">TensorFlow</span><span class="chip">AWS</span><span class="chip">Figma</span>
         </div>
       </div>
-      <div class="bento-card b-loc"><span class="flabel">Location</span><strong>Vijaypura, India</strong></div>
+      <div class="bento-card b-loc"><span class="flabel">Location</span><strong>Vijayapura, India</strong></div>
       <div class="bento-card b-edu"><span class="flabel">Education</span><strong>MCA, 2024–2026</strong></div>
-      <div class="bento-card b-cgpa"><span class="flabel">CGPA (BCA)</span><strong>8.12</strong></div>
+      <div class="bento-card b-cgpa"><span class="flabel">CGPA</span><strong>MCA 7.63, BCA 8.12</strong></div>
       <div class="bento-card b-lang"><span class="flabel">Languages</span><strong>English, Hindi, Kannada</strong></div>
       <div class="bento-card b-cur"><span class="flabel">Currently</span><strong>Full-stack + Generative AI</strong></div>
       <div class="bento-card b-look"><span class="flabel">Looking for</span><strong>Entry-level SDE role</strong></div>
@@ -453,10 +444,9 @@
         </div>
         <div class="tl-item">
           <h3>Data Science Intern</h3>
-          <p class="tl-meta">Shriram Solutions, Vijaypura, India · Apr 2024 – Jun 2024</p>
+          <p class="tl-meta">Shriram Solutions, Vijayapura, India · Apr 2024 – Jun 2024</p>
           <ul>
             <li>Applied Python, machine learning and computer vision techniques, including data preprocessing, to real-world problem solving.</li>
-            <li>Built a Leaf Disease Prediction System to detect plant diseases from leaf images for early crop identification.</li>
             <li>Performed image preprocessing — segmentation, feature extraction and enhancement — to improve model performance.</li>
             <li>Used OpenCV, TensorFlow/PyTorch, NumPy, Pandas and Scikit-learn for analysis, model development and evaluation.</li>
           </ul>
@@ -470,16 +460,10 @@
       <div class="section-head reveal">
         <p class="kicker">Projects</p>
         <h2>Things I've built</h2>
-        <p>A mix of full-stack platforms and applied machine learning, spanning healthcare analytics, dashboards, agriculture and campus systems. Tap a project to expand it.</p>
+        <p>Full-stack platforms spanning healthcare analytics, dashboards and campus systems. Tap a project to expand it.</p>
       </div>
 
-      <div class="filter-row" role="tablist" aria-label="Filter projects by type">
-        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
-        <button class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack</button>
-        <button class="filter-btn" data-filter="ml" role="tab" aria-selected="false">Applied ML</button>
-      </div>
-
-      <div class="proj" data-cat="fullstack">
+      <div class="proj">
         <div class="proj-grid">
           <div class="mockup"><div class="mockup-bar"><span></span><span></span><span></span></div>
             <div class="mockup-body mb-chart"><i style="height:40%"></i><i style="height:70%"></i><i style="height:50%"></i><i style="height:85%"></i><i style="height:60%"></i><div class="mb-badge">Live feed</div></div></div>
@@ -495,7 +479,7 @@
         </div>
       </div>
 
-      <div class="proj" data-cat="fullstack">
+      <div class="proj">
         <div class="proj-grid">
           <div class="mockup"><div class="mockup-bar"><span></span><span></span><span></span></div>
             <div class="mockup-body mb-grid"><div class="mb-side"></div><div class="mb-cells"><i></i><i></i><i></i><i></i></div></div></div>
@@ -505,28 +489,12 @@
               <p>Scalable full-stack web application with an interactive analytics dashboard, secure multi-device authentication, social login integration, role-based access control and a responsive, animated UI.</p>
               <div class="tag-row"><span class="tag">React.js</span><span class="tag">Node.js</span><span class="tag">REST APIs</span></div>
               <a class="proj-link" href="https://github.com/srushtiwarad/nexuss.git" target="_blank" rel="noopener">View code <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-              <a class="proj-link" href="https://nexuss-eight.vercel.app" target="_blank" rel="noopener" style="margin-left:16px;">Live Demo</a>
-            </div></details>
+               <a class="proj-link" href="https://nexuss-eight.vercel.app" target="_blank" rel="noopener" style="margin-left:16px;">Live Demo</a>
           </div>
         </div>
       </div>
 
-      <div class="proj" data-cat="ml">
-        <div class="proj-grid">
-          <div class="mockup"><div class="mockup-bar"><span></span><span></span><span></span></div>
-            <div class="mockup-body mb-blob"><i></i><div class="ln"></div></div></div>
-          <div class="proj-main">
-            <details><summary><div><div class="proj-title">Leaf Disease Prediction System</div><div class="proj-cat">Applied ML / CV</div></div><span class="proj-toggle"></span></summary>
-            <div class="proj-body">
-              <p>Plant disease detection system trained on leaf image datasets to identify early signs of crop disease and support timely preventive action by farmers. Applied image segmentation and feature extraction, then trained CNN and SVM models for classification.</p>
-              <div class="tag-row"><span class="tag">Python</span><span class="tag">TensorFlow/PyTorch</span><span class="tag">OpenCV</span><span class="tag">CNN</span><span class="tag">SVM</span></div>
-              <a class="proj-link" href="https://github.com/srushtiwarad" target="_blank" rel="noopener">View code <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-            </div></details>
-          </div>
-        </div>
-      </div>
-
-      <div class="proj" data-cat="fullstack">
+      <div class="proj">
         <div class="proj-grid">
           <div class="mockup"><div class="mockup-bar"><span></span><span></span><span></span></div>
             <div class="mockup-body mb-form"><div class="ln" style="width:80%"></div><div class="ln" style="width:60%"></div><div class="ln" style="width:70%"></div><div class="btnln"></div></div></div>
@@ -536,16 +504,16 @@
               <p>College complaint management platform with role-based authentication for students and administrators, including secure registration and login. Deployed on AWS Free Tier.</p>
               <div class="tag-row"><span class="tag">Python (Flask)</span><span class="tag">SQLite</span><span class="tag">HTML/CSS</span><span class="tag">AWS</span></div>
               <a class="proj-link" href="https://github.com/srushtiwarad/campus-main.git" target="_blank" rel="noopener">View code <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-              <a class="proj-link" href="https://campus-complaint-6i3o.onrender.com/" target="_blank" rel="noopener" style="margin-left : 16px;">Live Demo </a>
+               <a class="proj-link" href="https://campus-complaint-6i3o.onrender.com/" target="_blank" rel="noopener" style="margin-left : 16px;">Live Demo </a>
             </div></details>
           </div>
         </div>
       </div>
-     
+      <!-- TODO: once a project is deployed, add a "Live demo" link next to "View code" — highest-impact addition you can make next. -->
 
       <div style="margin-top:32px;">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=srushtiwarad&theme=tokyonight" alt="GitHub profile summary" style="border-radius:var(--radius);width:49%;min-width:260px;margin-right:2%;">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=srushtiwarad&theme=tokyonight" alt="Languages used on GitHub" style="border-radius:var(--radius);width:49%;min-width:260px;">
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=srushtiwarad&theme=tokyonight" alt="GitHub profile summary" style="border-radius:var(--radius);width:49%;min-width:260px;margin-right:2%;aspect-ratio:17/10;object-fit:contain;">
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=srushtiwarad&theme=tokyonight" alt="Languages used on GitHub" style="border-radius:var(--radius);width:49%;min-width:260px;aspect-ratio:17/10;object-fit:contain;">
       </div>
     </div>
   </section>
@@ -557,8 +525,8 @@
         <h2>What I work with</h2>
       </div>
       <div class="skill-groups">
-        <div class="skill-group"><h3>Programming languages</h3><div class="chip-row"><span class="chip">Python — Intermediate</span><span class="chip">JavaScript</span><span class="chip">Java — Basic</span><span class="chip">C++ — Basic</span></div></div>
-        <div class="skill-group"><h3>Web &amp; frameworks</h3><div class="chip-row"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">React.js</span><span class="chip">Node.js</span></div></div>
+        <div class="skill-group"><h3>Programming languages</h3><div class="chip-row"><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">Java</span><span class="chip">C++</span></div></div>
+        <div class="skill-group"><h3>Web &amp; frameworks</h3><div class="chip-row"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">React.js</span><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">JWT</span></div></div>
         <div class="skill-group"><h3>Databases</h3><div class="chip-row"><span class="chip">MongoDB</span><span class="chip">SQLite</span><span class="chip">SQL</span></div></div>
         <div class="skill-group"><h3>Tools &amp; platforms</h3><div class="chip-row"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Jira</span><span class="chip">Figma</span></div></div>
         <div class="skill-group"><h3>Cloud &amp; DevOps</h3><div class="chip-row"><span class="chip">AWS (EC2, S3)</span><span class="chip">Docker</span><span class="chip">Jenkins</span></div></div>
@@ -571,8 +539,8 @@
   <section id="education">
     <div class="wrap">
       <div class="section-head reveal"><p class="kicker">Education</p><h2>Where I've studied</h2></div>
-      <div class="edu-item"><h3>Master of Computer Applications (MCA)</h3><p class="tl-meta">Gogte Institute of Technology, Belagavi, India · 2024 – 2026</p></div>
-      <div class="edu-item"><h3>Bachelor of Computer Applications (BCA)</h3><p class="tl-meta">BLDEA's A.S. Patil College of Commerce, Vijaypura, India · 2021 – 2024 · CGPA 8.12</p></div>
+      <div class="edu-item"><h3>Master of Computer Applications (MCA)</h3><p class="tl-meta">Gogte Institute of Technology, Belagavi, India · 2024 – 2026 · CGPA 7.63</p></div>
+      <div class="edu-item"><h3>Bachelor of Computer Applications (BCA)</h3><p class="tl-meta">BLDEA's A.S. Patil College of Commerce, Vijayapura, India · 2021 – 2024 · CGPA 8.12</p></div>
     </div>
   </section>
 
@@ -594,7 +562,7 @@
 </main>
 
 <footer class="wrap">
-  <span>Srushti Warad — Vijaypura, India</span>
+  <span>Srushti Warad — Vijayapura, India</span>
   <span>Built with HTML, CSS &amp; JS</span>
 </footer>
 
@@ -637,24 +605,31 @@
     window.scrollTo({top:0, behavior: reduceMotion ? 'auto' : 'smooth'});
   });
 
-  // Project filter tabs
-  document.querySelectorAll('.filter-btn').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      document.querySelectorAll('.filter-btn').forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
-      btn.classList.add('active'); btn.setAttribute('aria-selected','true');
-      var f = btn.dataset.filter;
-      document.querySelectorAll('.proj').forEach(function(card){
-        var match = (f === 'all' || card.dataset.cat === f);
-        if(match){
-          card.style.display = '';
-          requestAnimationFrame(function(){ card.classList.remove('proj-hidden'); });
-        } else {
-          card.classList.add('proj-hidden');
-          setTimeout(function(){ card.style.display = 'none'; }, reduceMotion ? 0 : 220);
-        }
-      });
-    });
+  // Reliable section jumping: smooth-scroll, then re-align if any late layout shift moved the target
+  function jumpTo(id){
+    var el = document.getElementById(id);
+    if(!el) return;
+    el.scrollIntoView({behavior: reduceMotion ? 'auto' : 'smooth', block: 'start'});
+    if(history.replaceState) history.replaceState(null, '', '#' + id);
+    var last = -1, same = 0, fixes = 0;
+    var iv = setInterval(function(){
+      var cur = window.scrollY;
+      if(cur !== last){ last = cur; same = 0; return; }
+      if(++same < 3) return;
+      var margin = parseFloat(getComputedStyle(el).scrollMarginTop) || 0;
+      var off = el.getBoundingClientRect().top - margin;
+      var atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      if(Math.abs(off) > 2 && !atBottom && fixes++ < 2){ window.scrollBy({top: off, behavior: 'auto'}); same = 0; last = -1; }
+      else clearInterval(iv);
+    }, 80);
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    var id = a.getAttribute('href').slice(1);
+    if(!id || id === 'main-content') return;
+    a.addEventListener('click', function(e){ e.preventDefault(); jumpTo(id); });
   });
+
+
   if('IntersectionObserver' in window){
     var navObs = new IntersectionObserver(function(entries){
       entries.forEach(function(e){
@@ -694,7 +669,12 @@
         }
       });
     }, {threshold:0.5});
-    document.querySelectorAll('.stat-num').forEach(function(el){ statObs.observe(el); });
+    document.querySelectorAll('.stat-num').forEach(function(el){
+      // Real numbers already live in the HTML. Only when motion is allowed do we reset to 0 (off-screen, behind the loader) and count up on view.
+      if(reduceMotion) return;
+      el.textContent = (0).toFixed(parseInt(el.dataset.decimal || '0'));
+      statObs.observe(el);
+    });
 
     // Typing-code terminal boot sequence
     var codeEl = document.getElementById('terminalCode'), termBox = document.getElementById('terminalBox');
@@ -742,10 +722,10 @@
 
     var commands = {
       help: "Available commands: about, skills, projects, experience, education, contact, resume, whoami, sudo hire-me, theme, clear",
-      about: "Full-stack developer (MCA student) who builds with React, Node.js and MongoDB, plus applied ML/CV experience. Based in Vijaypura, India. Open to entry-level SDE roles.",
-      skills: "Languages: Python, JavaScript, Java, C++\nWeb: HTML, CSS, React.js, Node.js\nData: MongoDB, SQLite, SQL\nCloud/DevOps: AWS, Docker, Jenkins\nML: TensorFlow, PyTorch, OpenCV, scikit-learn",
+      about: "Full-stack developer (MCA student) who builds with React, Node.js and MongoDB, plus applied ML/CV experience. Based in Vijayapura, India. Open to entry-level SDE roles.",
+      skills: "Languages: Python, JavaScript, Java, C++\nWeb: HTML, CSS, React.js, Node.js, Express.js, JWT\nData: MongoDB, SQLite, SQL\nCloud/DevOps: AWS, Docker, Jenkins\nML: TensorFlow, PyTorch, OpenCV, scikit-learn",
       experience: "Full Stack Dev Intern — VTU's VRIF (Feb–May 2026)\nData Science Intern — Shriram Solutions (Apr–Jun 2024)",
-      education: "MCA — Gogte Institute of Technology (2024–2026)\nBCA — BLDEA's A.S. Patil College of Commerce (2021–2024), CGPA 8.12",
+      education: "MCA — Gogte Institute of Technology (2024–2026), CGPA 7.63\nBCA — BLDEA's A.S. Patil College of Commerce (2021–2024), CGPA 8.12",
       whoami: "srushti-warad — full-stack developer, open to entry-level roles"
     };
 
@@ -765,7 +745,7 @@
       var outDiv = document.createElement('div');
       outDiv.className = 'out';
       if(lower === 'projects'){
-        outDiv.innerHTML = "AIDOWS — healthcare outbreak platform (<a href='https://github.com/srushtiwarad/aidows.git' target='_blank' rel='noopener'>repo</a>)\nNexus AI Dashboard — analytics dashboard (<a href='https://github.com/srushtiwarad/nexuss.git' target='_blank' rel='noopener'>repo</a>)\nLeaf Disease Prediction — CNN/SVM plant disease detection (<a href='https://github.com/srushtiwarad' target='_blank' rel='noopener'>repo</a>)\nCampus Complaint System — Flask + AWS (<a href='https://github.com/srushtiwarad/campus-main.git' target='_blank' rel='noopener'>repo</a>)";
+        outDiv.innerHTML = "AIDOWS — healthcare outbreak platform (<a href='https://github.com/srushtiwarad/aidows.git' target='_blank' rel='noopener'>repo</a>)\nNexus AI Dashboard — analytics dashboard (<a href='https://github.com/srushtiwarad/nexuss.git' target='_blank' rel='noopener'>repo</a>)\nCampus Complaint System — Flask + AWS (<a href='https://github.com/srushtiwarad/campus-main.git' target='_blank' rel='noopener'>repo</a>)";
       } else if(lower === 'contact'){
         outDiv.innerHTML = "Email: <a href='mailto:srushtiw13020@gmail.com'>srushtiw13020@gmail.com</a>\nPhone: +91 90364 87299\nGitHub: <a href='https://github.com/srushtiwarad' target='_blank' rel='noopener'>srushtiwarad</a>\nLinkedIn: <a href='https://linkedin.com/in/srushti-warad-713395349' target='_blank' rel='noopener'>srushti-warad</a>";
       } else if(lower === 'resume' || lower === 'résumé'){
@@ -854,9 +834,12 @@
     ];
     var active = 0, filtered = items;
 
-    function scrollToSection(id){
-      var el = document.getElementById(id);
-      if(el) el.scrollIntoView({behavior: reduceMotion ? 'auto' : 'smooth'});
+    function scrollToSection(id){ jumpTo(id); }
+    function setActive(i, scrollIntoList){
+      active = i;
+      var rows = list.querySelectorAll('.cmdk-item');
+      rows.forEach(function(r, idx){ r.classList.toggle('active', idx === i); });
+      if(scrollIntoList && rows[i]) rows[i].scrollIntoView({block: 'nearest'});
     }
     function render(){
       list.innerHTML = '';
@@ -873,7 +856,7 @@
         var label = document.createElement('span'); label.textContent = item.label;
         var kbd = document.createElement('span'); kbd.className = 'kbd'; kbd.textContent = item.hint;
         row.appendChild(label); row.appendChild(kbd);
-        row.addEventListener('mouseenter', function(){ active = i; render(); });
+        row.addEventListener('mouseenter', function(){ setActive(i, false); });
         row.addEventListener('click', function(){ close(); item.action(); });
         list.appendChild(row);
       });
@@ -891,8 +874,8 @@
       active = 0; render();
     });
     cmdkInput.addEventListener('keydown', function(e){
-      if(e.key === 'ArrowDown'){ e.preventDefault(); active = Math.min(active+1, filtered.length-1); render(); }
-      else if(e.key === 'ArrowUp'){ e.preventDefault(); active = Math.max(active-1, 0); render(); }
+      if(e.key === 'ArrowDown'){ e.preventDefault(); setActive(Math.min(active+1, filtered.length-1), true); }
+      else if(e.key === 'ArrowUp'){ e.preventDefault(); setActive(Math.max(active-1, 0), true); }
       else if(e.key === 'Enter'){ e.preventDefault(); if(filtered[active]){ close(); filtered[active].action(); } }
       else if(e.key === 'Escape'){ close(); }
     });
@@ -904,8 +887,7 @@
     });
   })();
 
-  console.log('%cLooking for a full-stack + GenAI hire? 👋', 'color:#F2A93C;font-size:16px;font-weight:bold;');
-  console.log('%cGet in touch: srushtiw13020@gmail.com', 'color:#5FD9C4;font-size:13px;');
+  console.log('👋 Looking for a full-stack + GenAI hire? Get in touch: srushtiw13020@gmail.com');
 </script>
 </body>
 </html>
